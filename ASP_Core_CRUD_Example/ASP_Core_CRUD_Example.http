@@ -1,0 +1,6 @@
+@ASP_Core_CRUD_Example_HostAddress = http://localhost:5056
+
+GET {{ASP_Core_CRUD_Example_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
